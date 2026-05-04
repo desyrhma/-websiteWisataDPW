@@ -1,0 +1,151 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color:#F8EDE3;
+    margin: 0;
+}
+
+/* header */
+.container {
+    width: 900px;
+    margin: auto;
+    box-shadow: 4px 5px 40px #8D493A;
+    background: #F8EDE3;
+}
+p>b{
+    font-size: 150%;
+    
+}
+.header {
+    background-color:#8D493A;
+    color: #F8EDE3;
+    font-size: 120%;
+    text-align: center;
+    padding: 10px;
+}
+
+.header img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 2%;
+}
+
+.header p {
+    font-size: 12px;
+}
+
+/* MENU */
+.menu {
+    background-color:#D0B8A8;
+    padding: 10px;
+    box-shadow: 2px 2px 15px #8D493A;
+}
+
+.menu a {
+    color: #F8EDE3;
+    background-color: #8D493A;
+    text-decoration: none;
+    border: 1px solid #F8EDE3;
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    padding: 15px;
+}
+h3{
+    font-size: 150%;
+    color:#8D493A;
+    border-bottom: 1px solid #8D493A;
+}
+
+
+.main {
+    width: 60%;
+    text-align: justify;
+}
+
+.main h2 {
+    border-bottom: 1px solid #8D493A;
+    color:#8D493A;
+}
+
+.wisata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    width: 40%;
+    border: 1px solid #8D493A;
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 2px 2px 15px #8D493A;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 35%;
+    padding-left: 80px;
+}
+
+.box {
+    border: 2px solid #8D493A;
+    color: #8D493A;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+legend{
+    color: #8D493A;
+}
+
+.box h3 {
+    background-color:#8D493A;
+    color: #F8EDE3;
+    padding: 5px;
+    margin: -10px -10px 10px -10px;
+    
+}
+
+.box input,
+.box select {
+    width: 90%;
+    margin-bottom: 15px;
+    padding: 5px;
+    border: 3px solid  #8D493A;
+    
+}
+
+.box button {
+    background-color:#8D493A;
+    color: #F8EDE3;
+    border: none;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: 1px solid #F8EDE3;
+}
+
+.box fieldset{
+    background-color:#D0B8A8;
+    border-radius: 3% ;
+    border: 2px solid  #8D493A;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #8D493A;
+    color: #F8EDE3;
+    box-shadow: 2px 2px 15px #D0B8A8;
+    text-align: center;
+    padding: 10px;
+}
